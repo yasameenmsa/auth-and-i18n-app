@@ -1,0 +1,11 @@
+{
+  "home": {
+    "title": "مرحبا بكم في Next.js",
+    "description": "ابدأ بالتعديل على src/app/[lang]/page.tsx",
+    "deploy": "نشر الآن",
+    "readDocs": "اقرأ وثائقنا",
+    "learn": "تعلم",
+    "examples": "أمثلة",
+    "goToNextjs": "اذهب إلى nextjs.org"
+  }
+}
